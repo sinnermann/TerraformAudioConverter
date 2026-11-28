@@ -1,0 +1,2 @@
+bucket_prefix  = "your-unique-polly-prefix"
+polly_voice_id = "Emma"
